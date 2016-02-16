@@ -6,7 +6,7 @@ No carro, os sensores são conectados ao Arduino que, por sua vez, encapsula os 
 
 Sendo assim, as leituras dos sensores no carro serão recebidas na porta serial USB do computador:
 
-![Arquitetura de Hardware](https://dl.dropbox.com/s/vy3v9qqz6i7cq7w/Arq_hardware.png?dl=0)
+![Arquitetura de Hardware](https://dl.dropbox.com/s/jkjkn2ccahkzl2c/Arq_hardware.png?dl=0)
 
 ### Componentes utilizados
 
@@ -15,7 +15,7 @@ Sendo assim, as leituras dos sensores no carro serão recebidas na porta serial 
 ## Cliente (software)
 ### Leitura e atualização dos dados
 
-![Arquitetura do Cliente: Leitura dos dados](https://dl.dropbox.com/s/kr0iucwtuvkvoi7/Arq_softCliente_menor.png?dl=0)
+![Arquitetura do Cliente: Leitura dos dados](https://dl.dropbox.com/s/lznuskdpukjg6eq/Arq_softCliente_menor.png?dl=0)
 
 #### Classe ```SerialPortBaja```
 A leitura dos dados recebidos na porta USB é executada por um objeto da classe ```SerialPortBaja```. Essa classe foi estendida da original ```SerialPort``` para melhorar o suporte à recepção de dados via porta USB. Toda vez que algum dado se faz disponível no buffer de leitura desse objeto, o evento ```DataReceived``` é disparado que, então, vai ler todos os bytes disponíveis e armazenar em uma fila do tipo ```ConcurrentQueue```. Sendo assim, para ler os dados recebidos é preciso desenfileirar desta fila.
