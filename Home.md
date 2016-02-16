@@ -1,4 +1,4 @@
-<img src="https://dl.dropbox.com/s/6p6fo0y2pxdqdd1/logo-baja.png?dl=0" align="center" />
+<img src="https://dl.dropbox.com/s/8bx2xylncyaisph/logo-baja.png?dl=0" align="center" />
 
 TeleBaja-UEA - Cliente para Sistema de Telemetria
 -----
